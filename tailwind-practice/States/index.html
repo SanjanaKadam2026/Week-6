@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 10 - States</title>
+  <link href="/src/style.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 p-8">
+
+  <h1 class="text-3xl font-bold mb-8">
+    Hover and Focus Practice
+  </h1>
+
+  <h2 class="text-xl font-semibold mb-4">Hover Buttons</h2>
+
+  <div class="flex flex-wrap gap-4">
+
+    <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-800">
+      Blue Button
+    </button>
+
+    <button class="bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-800">
+      Green Button
+    </button>
+
+    <button class="bg-purple-600 text-white px-6 py-3 rounded-lg hover:bg-purple-800">
+      Purple Button
+    </button>
+
+  </div>
+
+</body>
+</html>
+
+
+<h2 class="text-xl font-semibold mt-10 mb-4">
+  Different Hover Effects
+</h2>
+
+<div class="flex flex-wrap gap-6">
+
+  <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:scale-105">
+    Scale Effect
+  </button>
+
+  <button class="bg-green-600 text-white px-6 py-3 rounded-lg hover:shadow-xl">
+    Shadow Effect
+  </button>
+
+  <button class="bg-purple-600 text-white px-6 py-3 rounded-lg hover:opacity-70">
+    Opacity Effect
+  </button>
+
+  <button class="bg-orange-500 text-white px-6 py-3 rounded-lg hover:rotate-3">
+    Rotate Effect
+  </button>
+
+</div>
+
+
+<h2 class="text-xl font-semibold mt-10 mb-4">
+  Focus Input Example
+</h2>
+
+<div class="bg-white p-6 rounded-xl shadow max-w-md">
+
+  <label class="block font-semibold mb-2">
+    Your Name
+  </label>
+
+  <input
+    type="text"
+    placeholder="Enter your name"
+    class="w-full border border-gray-300 p-3 rounded-lg outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200"
+  >
+
+  <label class="block font-semibold mt-5 mb-2">
+    Your Email
+  </label>
+
+  <input
+    type="email"
+    placeholder="Enter your email"
+    class="w-full border border-gray-300 p-3 rounded-lg outline-none focus:border-green-500 focus:ring-2 focus:ring-green-200"
+  >
+
+</div>
+
+
+<h2 class="text-xl font-semibold mt-10 mb-4">
+  Group Hover Example
+</h2>
+
+<div class="group bg-white p-6 rounded-xl shadow max-w-sm cursor-pointer hover:shadow-xl transition duration-300">
+
+  <div class="bg-blue-100 rounded-lg p-10 text-center text-5xl">
+    💻
+  </div>
+
+  <h3 class="text-xl font-bold mt-4 group-hover:text-blue-600">
+    Web Development
+  </h3>
+
+  <p class="text-gray-600 mt-2">
+    Learn modern web development.
+  </p>
+
+  <button class="bg-blue-600 text-white px-5 py-2 rounded-lg mt-4 group-hover:bg-blue-800">
+    View Details
+  </button>
+
+</div>
+
+
+
+<h2 class="text-xl font-semibold mt-10 mb-4">
+  Disabled Button Example
+</h2>
+
+<div class="flex flex-wrap gap-4">
+
+  <button class="bg-blue-600 text-white px-6 py-3 rounded-lg">
+    Active Button
+  </button>
+
+  <button disabled class="bg-blue-600 text-white px-6 py-3 rounded-lg disabled:opacity-50 disabled:cursor-not-allowed">
+    Disabled Button
+  </button>
+
+</div>

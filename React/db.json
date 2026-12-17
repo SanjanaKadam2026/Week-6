@@ -1,0 +1,19 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Sanjana",
+      "course": "React JS"
+    },
+    {
+      "id": "2",
+      "name": "Gitanjali",
+      "course": "Python"
+    },
+    {
+      "id": "3",
+      "name": "Priya",
+      "course": "JavaScript"
+    }
+  ]
+}

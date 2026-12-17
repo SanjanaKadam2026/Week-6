@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Video 16 - Responsive Navbar</title>
+
+    <link href="/src/style.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md">
+
+        <div class="max-w-6xl mx-auto px-4">
+
+            <div class="flex justify-between items-center h-16">
+
+                <!-- Logo -->
+                <div>
+                    <a href="#" class="text-2xl font-bold text-blue-600">
+                        MyWebsite
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center gap-6">
+
+                    <a href="#" class="text-gray-600 hover:text-blue-600">
+                        Home
+                    </a>
+
+                    <a href="#" class="text-gray-600 hover:text-blue-600">
+                        About
+                    </a>
+
+                    <a href="#" class="text-gray-600 hover:text-blue-600">
+                        Services
+                    </a>
+
+                    <a href="#" class="text-gray-600 hover:text-blue-600">
+                        Contact
+                    </a>
+
+                </div>
+
+                <!-- Login Button -->
+                <div class="hidden md:block">
+                    <a href="#" class="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700">
+                        Login
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Icon -->
+                <div class="md:hidden">
+                    <button class="text-gray-600 text-2xl">
+                        ☰
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-4 py-16 text-center">
+
+        <h1 class="text-4xl font-bold text-gray-800 mb-5">
+            Responsive Navigation
+        </h1>
+
+        <p class="text-gray-600 text-lg">
+            Resize your browser to see the responsive navbar.
+        </p>
+
+    </main>
+
+</body>
+</html>

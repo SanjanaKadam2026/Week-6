@@ -1,0 +1,61 @@
+/* @import "tailwindcss"; */
+
+
+/* @theme {
+    --color-brand: #2563eb;
+    --color-secondary: #9333ea;
+    --color-accent: #16a34a;
+
+    --spacing-18: 4.5rem;
+    --spacing-22: 5.5rem;
+
+    --breakpoint-3xl: 120rem;
+} */
+
+@import "tailwindcss";
+
+/* @theme {
+    --font-poppins: "Poppins", sans-serif;
+    --font-roboto: "Roboto", sans-serif;
+}
+
+@utility primary-btn {
+  @apply bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition;
+}
+
+@utility card-box {
+  @apply bg-white p-6 rounded-xl shadow hover:shadow-lg transition;
+}
+
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+@import "tailwindcss";
+
+.card {
+  @apply bg-white p-8 rounded-2xl shadow-lg max-w-sm text-center;
+}
+
+.card-title {
+  @apply text-3xl font-bold text-blue-600 mb-4;
+}
+
+.card-text {
+  @apply text-gray-600 mb-6 leading-relaxed;
+}
+
+.primary-btn {
+  @apply bg-blue-600 text-white px-5 py-2 rounded-lg font-semibold;
+}
+
+.secondary-btn {
+  @apply bg-gray-200 text-gray-800 px-5 py-2 rounded-lg font-semibold ml-2;
+}
+ */
+
+
+
+.btn-blue {
+  @apply bg-blue-600 text-white px-5 py-2 rounded-lg;
+}

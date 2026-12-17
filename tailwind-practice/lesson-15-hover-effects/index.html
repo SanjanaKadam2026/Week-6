@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hover Effects</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="bg-gray-100 min-h-screen p-8">
+
+  <h1 class="text-4xl font-bold text-center mb-10">
+    Tailwind Hover Effects
+  </h1>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+
+    <!-- Card 1 -->
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-2xl transition duration-300">
+      <h2 class="text-xl font-bold mb-3">Shadow Effect</h2>
+      <p class="text-gray-500 mb-5">Hover to increase shadow.</p>
+      <button class="btn-blue">Hover Me</button>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-white p-6 rounded-xl shadow hover:scale-105 transition duration-300">
+      <h2 class="text-xl font-bold mb-3">Scale Effect</h2>
+      <p class="text-gray-500 mb-5">Hover to increase card size.</p>
+      <button class="bg-purple-600 text-white px-5 py-2 rounded-lg">
+        Hover Me
+      </button>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-white p-6 rounded-xl shadow">
+      <h2 class="text-xl font-bold mb-3">Color Effect</h2>
+      <p class="text-gray-500 mb-5">Hover to change button color.</p>
+      <button class="bg-green-500 text-white px-5 py-2 rounded-lg hover:bg-red-500 transition-colors duration-300">
+        Change Color
+      </button>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-white p-6 rounded-xl shadow">
+      <h2 class="text-xl font-bold mb-3">Text Effect</h2>
+      <p class="text-gray-500 mb-5 hover:text-blue-600 hover:font-bold transition-all duration-300">
+        Hover over this paragraph.
+      </p>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="bg-white p-6 rounded-xl shadow">
+      <h2 class="text-xl font-bold mb-3">Rotate Effect</h2>
+      <div class="text-5xl inline-block hover:rotate-45 transition-transform duration-500">
+        ⭐
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="bg-white p-6 rounded-xl shadow">
+      <h2 class="text-xl font-bold mb-3">Translate Effect</h2>
+      <button class="bg-pink-600 text-white px-5 py-2 rounded-lg hover:translate-x-4 transition-transform duration-300">
+        Move Right
+      </button>
+    </div>
+
+  </div>
+
+</body>
+</html>

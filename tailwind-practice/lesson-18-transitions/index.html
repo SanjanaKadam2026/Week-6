@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind Transitions</title>
+  <link href="./style.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 min-h-screen">
+
+  <div class="max-w-6xl mx-auto px-6 py-12">
+
+    <h1 class="text-4xl font-bold text-center mb-3">
+      Tailwind Transitions
+    </h1>
+
+    <p class="text-gray-500 text-center mb-12">
+      Practice hover effects and smooth animations
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Card 1 -->
+      <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-2xl transition duration-500">
+        <div class="text-4xl mb-4">🚀</div>
+        <h2 class="text-xl font-bold mb-3">Shadow Transition</h2>
+        <p class="text-gray-500 mb-5">
+          Hover over this card to see the shadow effect.
+        </p>
+        <button class="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-800 transition duration-300">
+          Hover Me
+        </button>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white p-6 rounded-xl shadow-md hover:scale-105 transition duration-500">
+        <div class="text-4xl mb-4">🎨</div>
+        <h2 class="text-xl font-bold mb-3">Scale Transition</h2>
+        <p class="text-gray-500 mb-5">
+          Hover over this card to make it bigger.
+        </p>
+        <button class="bg-purple-600 text-white px-5 py-2 rounded-lg hover:scale-110 transition duration-300">
+          Hover Me
+        </button>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <div class="text-4xl mb-4">✨</div>
+        <h2 class="text-xl font-bold mb-3">Color Transition</h2>
+        <p class="text-gray-500 mb-5">
+          Hover over the button to change its color.
+        </p>
+        <button class="bg-green-500 text-white px-5 py-2 rounded-lg hover:bg-red-500 transition-colors duration-700">
+          Change Color
+        </button>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <div class="text-4xl mb-4">🌈</div>
+        <h2 class="text-xl font-bold mb-3">Opacity Transition</h2>
+        <p class="text-gray-500 mb-5">
+          Hover over the button to change opacity.
+        </p>
+        <button class="bg-orange-500 text-white px-5 py-2 rounded-lg hover:opacity-40 transition-opacity duration-500">
+          Hover Me
+        </button>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <div class="text-4xl mb-4">⚡</div>
+        <h2 class="text-xl font-bold mb-3">Rotate Transition</h2>
+        <p class="text-gray-500 mb-5">
+          Hover over the icon to rotate it.
+        </p>
+        <div class="text-5xl inline-block hover:rotate-45 transition-transform duration-500">
+          ⭐
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <div class="text-4xl mb-4">💎</div>
+        <h2 class="text-xl font-bold mb-3">Translate Transition</h2>
+        <p class="text-gray-500 mb-5">
+          Hover over the button to move it.
+        </p>
+        <button class="bg-pink-600 text-white px-5 py-2 rounded-lg hover:translate-x-3 transition-transform duration-500">
+          Move Me
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

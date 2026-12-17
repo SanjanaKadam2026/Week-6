@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 11 - Components</title>
+  <link href="/src/style.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 p-6 md:p-10">
+
+  <h1 class="text-3xl font-bold mb-8">
+    Tailwind Components Practice
+  </h1>
+
+  <!-- Button Components -->
+
+  <h2 class="text-xl font-bold mb-4">Button Components</h2>
+
+  <div class="flex flex-wrap gap-4">
+
+    <button class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold transition">
+      Primary
+    </button>
+
+    <button class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg font-semibold transition">
+      Success
+    </button>
+
+    <button class="bg-red-600 hover:bg-red-700 text-white px-6 py-3 rounded-lg font-semibold transition">
+      Danger
+    </button>
+
+    <button class="border border-gray-400 hover:bg-gray-200 px-6 py-3 rounded-lg font-semibold transition">
+      Secondary
+    </button>
+
+  </div>
+
+</body>
+</html>
+
+
+<!-- Card Components -->
+
+<h2 class="text-xl font-bold mt-10 mb-4">Card Components</h2>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+  <!-- Card 1 -->
+  <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition">
+
+    <div class="bg-blue-100 text-blue-600 w-14 h-14 rounded-lg flex items-center justify-center text-2xl">
+      💻
+    </div>
+
+    <h3 class="text-xl font-bold mt-4">Web Development</h3>
+
+    <p class="text-gray-600 mt-2">
+      Learn HTML, CSS, JavaScript and React.
+    </p>
+
+    <button class="bg-blue-600 text-white px-5 py-2 rounded-lg mt-5 hover:bg-blue-700">
+      Explore
+    </button>
+
+  </div>
+
+  <!-- Card 2 -->
+  <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition">
+
+    <div class="bg-green-100 text-green-600 w-14 h-14 rounded-lg flex items-center justify-center text-2xl">
+      🐍
+    </div>
+
+    <h3 class="text-xl font-bold mt-4">Python Development</h3>
+
+    <p class="text-gray-600 mt-2">
+      Learn Python programming and backend.
+    </p>
+
+    <button class="bg-green-600 text-white px-5 py-2 rounded-lg mt-5 hover:bg-green-700">
+      Explore
+    </button>
+
+  </div>
+
+  <!-- Card 3 -->
+  <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition">
+
+    <div class="bg-purple-100 text-purple-600 w-14 h-14 rounded-lg flex items-center justify-center text-2xl">
+      ⚛️
+    </div>
+
+    <h3 class="text-xl font-bold mt-4">React Development</h3>
+
+    <p class="text-gray-600 mt-2">
+      Create modern frontend applications.
+    </p>
+
+    <button class="bg-purple-600 text-white px-5 py-2 rounded-lg mt-5 hover:bg-purple-700">
+      Explore
+    </button>
+
+  </div>
+
+</div>
+
+
+<h2 class="text-xl font-bold mt-10 mb-4">Badge Components</h2>
+
+<div class="flex flex-wrap gap-3">
+
+  <span class="bg-green-100 text-green-700 px-4 py-2 rounded-full text-sm font-semibold">
+    Active
+  </span>
+
+  <span class="bg-yellow-100 text-yellow-700 px-4 py-2 rounded-full text-sm font-semibold">
+    Pending
+  </span>
+
+  <span class="bg-red-100 text-red-700 px-4 py-2 rounded-full text-sm font-semibold">
+    Rejected
+  </span>
+
+  <span class="bg-blue-100 text-blue-700 px-4 py-2 rounded-full text-sm font-semibold">
+    New
+  </span>
+
+</div>
+
+
+<h2 class="text-xl font-bold mt-10 mb-4">Profile Card</h2>
+
+<div class="bg-white max-w-sm mx-auto rounded-2xl shadow-lg overflow-hidden">
+
+  <div class="bg-blue-600 h-24"></div>
+
+  <div class="px-6 pb-6 text-center">
+
+    <div class="w-24 h-24 bg-blue-100 rounded-full mx-auto -mt-12 border-4 border-white flex items-center justify-center text-4xl">
+      👩‍💻
+    </div>
+
+    <h2 class="text-2xl font-bold mt-3">
+      Sanjana Kadam
+    </h2>
+
+    <p class="text-blue-600 font-medium">
+      Software Developer
+    </p>
+
+    <p class="text-gray-600 mt-3">
+      Passionate about web development and learning new technologies.
+    </p>
+
+    <div class="flex justify-center gap-3 mt-5">
+
+      <button class="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700">
+        Follow
+      </button>
+
+      <button class="border border-gray-300 px-5 py-2 rounded-lg hover:bg-gray-100">
+        Message
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<div class="card-box max-w-sm">
+  <h2 class="text-xl font-bold">Reusable Card</h2>
+
+  <p class="text-gray-600 mt-2">
+    This card uses a reusable utility.
+  </p>
+
+  <button class="primary-btn mt-4">
+    Get Started
+  </button>
+</div>
+

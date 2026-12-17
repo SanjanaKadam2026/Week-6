@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Video 14 - Icons</title>
+
+    <link href="/src/style.css" rel="stylesheet">
+
+    <!-- Heroicons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body class="bg-gray-100 p-8">
+
+    <h1 class="text-3xl font-bold text-center mb-10">
+        Tailwind CSS - Icons
+    </h1>
+
+    <!-- Badges with Icons -->
+    <div class="flex justify-center flex-wrap gap-4">
+
+        <!-- Success Badge -->
+        <span class="flex items-center gap-2 bg-green-200 text-green-800 px-3 py-2 rounded-full text-sm">
+            <i data-feather="check-circle" class="w-4 h-4"></i>
+            Completed
+        </span>
+
+        <!-- Warning Badge -->
+        <span class="flex items-center gap-2 bg-yellow-200 text-yellow-800 px-3 py-2 rounded-full text-sm">
+            <i data-feather="alert-circle" class="w-4 h-4"></i>
+            Warning
+        </span>
+
+        <!-- Error Badge -->
+        <span class="flex items-center gap-2 bg-red-200 text-red-800 px-3 py-2 rounded-full text-sm">
+            <i data-feather="x-circle" class="w-4 h-4"></i>
+            Error
+        </span>
+
+        <!-- Information Badge -->
+        <span class="flex items-center gap-2 bg-blue-200 text-blue-800 px-3 py-2 rounded-full text-sm">
+            <i data-feather="info" class="w-4 h-4"></i>
+            Information
+        </span>
+
+    </div>
+
+    <!-- Icon Buttons -->
+    <div class="flex justify-center gap-6 mt-12">
+
+        <button class="bg-blue-600 text-white p-3 rounded-lg hover:bg-blue-700">
+            <i data-feather="home"></i>
+        </button>
+
+        <button class="bg-green-600 text-white p-3 rounded-lg hover:bg-green-700">
+            <i data-feather="user"></i>
+        </button>
+
+        <button class="bg-red-600 text-white p-3 rounded-lg hover:bg-red-700">
+            <i data-feather="heart"></i>
+        </button>
+
+        <button class="bg-purple-600 text-white p-3 rounded-lg hover:bg-purple-700">
+            <i data-feather="settings"></i>
+        </button>
+
+    </div>
+
+    <!-- Profile Card -->
+    <div class="max-w-sm mx-auto bg-white rounded-xl shadow-lg p-6 mt-12">
+
+        <div class="flex items-center gap-4 mb-5">
+
+            <div class="bg-blue-100 text-blue-600 p-4 rounded-full">
+                <i data-feather="user" class="w-8 h-8"></i>
+            </div>
+
+            <div>
+                <h2 class="text-xl font-bold">Sanjana Kadam</h2>
+                <p class="text-gray-500 text-sm">Web Developer</p>
+            </div>
+
+        </div>
+
+        <div class="flex items-center gap-3 text-gray-600 mb-3">
+            <i data-feather="mail" class="w-5 h-5"></i>
+            <span>sanjana@example.com</span>
+        </div>
+
+        <div class="flex items-center gap-3 text-gray-600 mb-5">
+            <i data-feather="map-pin" class="w-5 h-5"></i>
+            <span>Pune, Maharashtra</span>
+        </div>
+
+        <button class="w-full bg-blue-600 text-white py-3 rounded-lg flex justify-center items-center gap-2 hover:bg-blue-700">
+            <i data-feather="user-plus" class="w-5 h-5"></i>
+            Follow
+        </button>
+
+    </div>
+
+    <script>
+        feather.replace();
+    </script>
+
+</body>
+</html>
